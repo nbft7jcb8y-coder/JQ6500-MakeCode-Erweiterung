@@ -1,0 +1,13 @@
+{
+    "name": "jq6500",
+    "version": "1.0.0",
+    "description": "Einfache UART-Steuerung für das JQ6500-Sprachmodul am BBC micro:bit V2.",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md"
+    ]
+}
